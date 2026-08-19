@@ -19,7 +19,7 @@ maven 'Maven-3.9'}
             }
             post {
                 always {
-                    junit 'target/test-reports/*.xml'
+                    junit 'target/surefire-reports/*.xml'
                 }
             }
         }
