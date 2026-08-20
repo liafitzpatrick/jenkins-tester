@@ -13,6 +13,11 @@ maven 'Maven-3.9'}
                 sh 'mvn -B clean package'
             }
         }
+	stage('Checkstlye') {
+		steps {
+			sh 'mvn checkstyle check'
+		}
+	}
         stage('Test') {
             steps {
                 sh 'mvn -B test'
